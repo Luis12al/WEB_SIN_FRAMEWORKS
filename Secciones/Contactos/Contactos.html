@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Tienda de Comida Orgánica</title>
+  <link rel="stylesheet" href="/Secciones/Contactos/CSS/contactos.css">
+</head>
+<header>
+    <div class="nav-container">
+        <div class="logo">Vida<span>Verde</span></div>
+        <nav>
+            <ul>
+                <li><a href="/index.html">Inicio</a></li>
+                <li><a href="/Secciones/Productos/Productos.html">Productos</a></li>
+                <li><a href="/Secciones/Categorias/Categorias.html">Categorías</a></li>
+                <li><a href="/Secciones/Nosotros/nosotros.html">Nosotros</a></li>
+                <li><a href="/Secciones/Blog/Blog.html">Blog</a></li>
+                <li><a href="/Secciones/Contactos/Contactos.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="nav-icons">
+            <a href="#"><i class="fa-search">🔍</i></a>
+            <a href="#"><i class="fa-user">👤</i></a>
+            <a href="#"><i class="fa-shopping-cart">🛒</i></a>
+        </div>
+        <div class="hamburger">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+        </div>
+    </div>
+</header>
+<body>
+  <!-- Sección de Contacto -->
+  <section id="contacto" class="contact-section">
+    <div class="container">
+      <h2>Contacto</h2>
+      <p>¿Tienes alguna pregunta o sugerencia? ¡Estamos aquí para ayudarte!</p>
+
+      <!-- Formulario de Contacto -->
+      <form id="contactForm" class="contact-form">
+        <div class="form-group">
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Correo Electrónico:</label>
+          <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Enviar Mensaje</button>
+      </form>
+
+      <!-- Información de Contacto -->
+      <div class="contact-info">
+        <h3>Información de Contacto</h3>
+        <p><strong>Teléfono:</strong> +123 456 7890</p>
+        <p><strong>Email:</strong> info@comidaorganica.com</p>
+        <p><strong>Dirección:</strong> Calle Principal #123, Ciudad Orgánica</p>
+      </div>
+
+      <!-- Mapa Interactivo -->
+      <div class="map-container">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.852419535003!2d-77.03652982484358!3d-12.046374191470932!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c9a5b9fbb613%3A0x7b9e0c5b9fbb613!2sPlaza%20Mayor%20de%20Lima!5e0!3m2!1ses!2spe!4v1698961234567!5m2!1ses!2spe" 
+          width="100%" 
+          height="300" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <script src="/script.js"></script>
+</body>
+</html>

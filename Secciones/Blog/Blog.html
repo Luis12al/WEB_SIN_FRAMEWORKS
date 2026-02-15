@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blogs</title>
+  <link rel="stylesheet" href="/Secciones/Blog/CSS/blog.css">
+</head>
+<header>
+    <div class="nav-container">
+        <div class="logo">Vida<span>Verde</span></div>
+        <nav>
+            <ul>
+                <li><a href="/index.html">Inicio</a></li>
+                <li><a href="/Secciones/Productos/Productos.html">Productos</a></li>
+                <li><a href="/Secciones/Categorias/Categorias.html">Categorías</a></li>
+                <li><a href="/Secciones/Nosotros/nosotros.html">Nosotros</a></li>
+                <li><a href="/Secciones/Blog/Blog.html">Blog</a></li>
+                <li><a href="/Secciones/Contactos/Contactos.html">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="nav-icons">
+            <a href="#"><i class="fa-search">🔍</i></a>
+            <a href="#"><i class="fa-user">👤</i></a>
+            <a href="#"><i class="fa-shopping-cart">🛒</i></a>
+        </div>
+        <div class="hamburger">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+        </div>
+    </div>
+</header>
+<body>
+  <!-- Sección de Blogs -->
+  <section id="blogs" class="blog-section">
+    <div class="container">
+      <h2>Blog</h2>
+      <p>Descubre consejos, recetas y noticias sobre comida orgánica.</p>
+
+      <!-- Barra de búsqueda y filtro -->
+      <div class="filters">
+        <input 
+          type="text" 
+          id="searchInput" 
+          placeholder="Buscar blogs..." 
+          oninput="filterBlogs()">
+        <select id="categoryFilter" onchange="filterBlogs()">
+          <option value="all">Todas las categorías</option>
+          <option value="recetas">Recetas</option>
+          <option value="consejos">Consejos</option>
+          <option value="noticias">Noticias</option>
+        </select>
+      </div>
+
+      <!-- Contenedor de los blogs -->
+      <div id="blogContainer" class="blog-container">
+        <!-- Artículos de blog -->
+        <article class="blog-card" data-category="recetas">
+          <img src="/imagenes/cookbook-746005_1280.jpg" alt="Receta de ensalada">
+          <h3>Receta: Ensalada de quinoa orgánica</h3>
+          <p>Aprende a preparar una deliciosa ensalada con ingredientes frescos y orgánicos.</p>
+          <a href="#" class="read-more">Leer más</a>
+        </article>
+
+        <article class="blog-card" data-category="consejos">
+          <img src="/imagenes/istockphoto-2081769995-1024x1024.jpg" alt="Consejos de alimentación">
+          <h3>Consejos para una dieta equilibrada</h3>
+          <p>Descubre cómo incorporar alimentos orgánicos en tu dieta diaria.</p>
+          <a href="#" class="read-more">Leer más</a>
+        </article>
+
+        <article class="blog-card" data-category="noticias">
+          <img src="/imagenes/istockphoto-2160078318-1024x1024.jpg" alt="Noticias sobre agricultura">
+          <h3>El futuro de la agricultura orgánica</h3>
+          <p>Conoce las tendencias y avances en el mundo de la agricultura sostenible.</p>
+          <a href="#" class="read-more">Leer más</a>
+        </article>
+
+        <article class="blog-card" data-category="recetas">
+          <img src="/imagenes/fruit-3222313_1280.jpg" alt="Receta de smoothie">
+          <h3>Receta: Smoothie de frutas tropicales</h3>
+          <p>Una bebida refrescante hecha con frutas orgánicas de temporada.</p>
+          <a href="#" class="read-more">Leer más</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <script src="/script.js"></script>
+</body>
+</html>
